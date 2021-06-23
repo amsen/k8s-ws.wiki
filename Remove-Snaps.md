@@ -13,8 +13,9 @@
     sudo snap remove core18
     sudo snap remove snapd
     ```
-* Unmount the snap mount points
-  Run `df`. If you find an entry that looks like `/snap/core/xxxx`, unmount it. xxxx will be diffeerent in your setup.
+* Unmount the snap mount points.
+  
+Run `df`. If you find an entry that looks like `/snap/core/xxxx`, unmount it. xxxx will be diffeerent in your setup.
     ```
     sudo umount /snap/core/xxxx
     ```
