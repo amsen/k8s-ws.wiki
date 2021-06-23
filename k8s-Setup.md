@@ -60,7 +60,8 @@
 	```
 	kubectl apply -f https://raw.githubusercontent.com/coreos/flannel/master/Documentation/kube-flannel.yml
 	```
-     At this point I’ve got a single node Kubernetes cluster up and running. Time to start clustering!!!
+     _At this point I’ve got a single node Kubernetes cluster up and running. Time to start clustering!!!_
+
   *  Connecting worker nodes
      From the previous flannel run, copy the join command and run the same on each of the worker nodes
 	```
