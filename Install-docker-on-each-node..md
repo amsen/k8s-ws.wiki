@@ -2,7 +2,7 @@
   The steps are pretty straight forward and explained well in the official [docker documentation](https://docs.docker.com/engine/install/ubuntu/) pages.
   Also remember to follow the [post installation steps](https://docs.docker.com/engine/install/linux-postinstall/) needed for Linux hosts.
 
-* Run docker version, to verify the setup. Note: You should not get any errors related to socket connections.
+* Run docker version, to verify the setup. _Note: You should not get any errors related to socket connections._
 
 ```
 Client: Docker Engine - Community
