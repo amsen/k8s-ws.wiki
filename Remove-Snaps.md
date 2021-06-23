@@ -7,13 +7,13 @@
     snapd   2.51      12159  latest/stable  canonical✓  snapd
     ```
             
-        - Remove the packages
-            ```
-            sudo snap remove lxd
-            sudo snap remove core18
-            sudo snap remove snapd
-            ```
-        - Unmount the snap mount points
+* Remove the packages
+    ```
+    sudo snap remove lxd
+    sudo snap remove core18
+    sudo snap remove snapd
+    ```
+* Unmount the snap mount points
         Run `df`. If you find an entry that looks like `/snap/core/xxxx`, unmount it. xxxx will be diffeerent in your setup.
             ```
             sudo umount /snap/core/xxxx
