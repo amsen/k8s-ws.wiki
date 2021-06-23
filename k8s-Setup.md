@@ -22,7 +22,7 @@
     swapon -s
     ```
   * Switch off swap in fstab. Comment the line in fstab which is meant for swap. `#/swap.img  none  swap  sw  0 0`
-  * Letting iptables see bridged traffic
+  * [Letting iptables see bridged traffic](https://kubernetes.io/docs/setup/production-environment/tools/kubeadm/install-kubeadm/#letting-iptables-see-bridged-traffic)
     ```
     cat <<EOF | sudo tee /etc/modules-load.d/k8s.conf
     br_netfilter
