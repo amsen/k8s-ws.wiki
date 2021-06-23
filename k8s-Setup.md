@@ -13,3 +13,11 @@
     }
     EOF
     ```
+  * Check and switch off swap
+    ```
+    swapon -s
+    Filename        Type    Size  Used  Priority
+    /dev/dm-1                               partition 1003516 1036  -2
+    sudo swapoff /dev/dm-1
+    swapon -s
+    ```
