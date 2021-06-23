@@ -55,3 +55,21 @@ Each of the nodes needs to be locked up to use a static IP address. I will only 
               - 8.8.8.8
               - 8.8.4.4         
       ```
+   * k8mnode
+      ```
+      # This is rewritten to assign the static ip to this node by Amit Sengupta
+      network:
+        version: 2
+        renderer: networkd
+        ethernets:
+          enp0s31f6:
+            dhcp4: false
+            addresses:
+            - 192.168.1.17/24
+            gateway4: 192.168.1.1
+            nameservers:
+              addresses:
+              - 8.8.8.8
+              - 8.8.4.4 
+      ```
+   * `sudo netplan apply` to stick the above changes in network configuration.
