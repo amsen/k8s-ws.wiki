@@ -14,18 +14,7 @@
     sudo snap remove snapd
     ```
 * Unmount the snap mount points
-        Run `df`. If you find an entry that looks like `/snap/core/xxxx`, unmount it. xxxx will be diffeerent in your setup.
-            ```
-            sudo umount /snap/core/xxxx
-            ```
-        - Remove and purge the snapd package
-            ```
-            sudo apt purge snapd
-            ```
-        - Remove any lingering snapd folders
-            ```
-            rm -rf ~/snap
-            sudo rm -rf /snap
-            sudo rm -rf /var/snap
-            sudo rm -rf /var/lib/snapd
-            ```
+  * Run `df`. If you find an entry that looks like `/snap/core/xxxx`, unmount it. xxxx will be diffeerent in your setup.
+    ```
+    sudo umount /snap/core/xxxx
+    ```
