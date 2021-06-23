@@ -21,3 +21,5 @@
     sudo swapoff /dev/dm-1
     swapon -s
     ```
+  * Switch off swap in fstab. Comment the line in fstab which is meant for swap. `#/swap.img  none  swap  sw  0 0`
+
