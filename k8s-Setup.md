@@ -68,3 +68,7 @@
 	kubeadm join 192.168.1.16:6443 --token ccqkf3.oiv8td9fmox0f1g7 \
 		--discovery-token-ca-cert-hash sha256:bd2aa05f8991bf42af505dd1a7c2dd43882235833a33fabda8fce00521ce8251
 	```
+  * If you need the join command for future worker nodes addition.
+	```
+	kubeadm token create --print-join-command	
+	```
