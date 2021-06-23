@@ -1,4 +1,4 @@
-**Snaps are great. We dont need them.**
+**Snaps are great. We dont need them.** [Ref](https://www.kevin-custer.com/blog/disabling-snaps-in-ubuntu-20-04/)
 * Check preinstalled snaps, `snap list`         
     ```
     Name    Version   Rev    Tracking       Publisher   Notes
