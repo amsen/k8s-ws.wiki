@@ -18,3 +18,7 @@
     ```
     sudo umount /snap/core/xxxx
     ```
+  * Remove and purge the snapd package.
+    ```
+    sudo apt purge snapd
+    ```
