@@ -72,3 +72,11 @@
 	```
 	kubeadm token create --print-join-command	
 	```
+  * After running the join command form all the node, the view from master node:
+	```
+	node@k8hnode:~$ kubectl get nodes
+	NAME      STATUS   ROLES                  AGE    VERSION
+	k8hnode   Ready    control-plane,master   108m   v1.21.2
+	k8lnode   Ready    <none>                 98m    v1.21.2
+	k8mnode   Ready    <none>                 98m    v1.21.2
+	```
