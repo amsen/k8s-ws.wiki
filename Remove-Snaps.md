@@ -1,4 +1,4 @@
-# Snaps are great. We dont need them.
+### Snaps are great. We dont need them.
 * Check preinstalled snaps, `snap list`         
     ```
     Name    Version   Rev    Tracking       Publisher   Notes
