@@ -50,3 +50,14 @@
 	sudo sysctl net.bridge.bridge-nf-call-iptables=1
 	sudo kubeadm init --pod-network-cidr=192.168.1.16/24
 	```
+  * Setup the admin.conf file as shown in the above output
+	```
+	mkdir -p $HOME/.kube
+	sudo cp -i /etc/kubernetes/admin.conf $HOME/.kube/config
+	sudo chown $(id -u):$(id -g) $HOME/.kube/config
+	```
+  *  [Flannel](https://github.com/flannel-io/flannel) - pod network overlay
+	```
+	kubectl apply -f https://raw.githubusercontent.com/coreos/flannel/master/Documentation/kube-flannel.yml
+	```
+     At this point I’ve got a single node Kubernetes cluster up and running. Time to start clustering!!!
