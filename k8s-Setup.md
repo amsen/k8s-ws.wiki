@@ -61,3 +61,9 @@
 	kubectl apply -f https://raw.githubusercontent.com/coreos/flannel/master/Documentation/kube-flannel.yml
 	```
      At this point I’ve got a single node Kubernetes cluster up and running. Time to start clustering!!!
+  *  Connecting worker nodes
+     From the previous flannel run, copy the join command and run the same on each of the worker nodes
+	```
+	kubeadm join 192.168.1.16:6443 --token ccqkf3.oiv8td9fmox0f1g7 \
+		--discovery-token-ca-cert-hash sha256:bd2aa05f8991bf42af505dd1a7c2dd43882235833a33fabda8fce00521ce8251
+	```
