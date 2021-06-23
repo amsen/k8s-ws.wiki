@@ -22,3 +22,10 @@
     ```
     sudo apt purge snapd
     ```
+  * Remove any lingering snapd folders
+    ```
+    rm -rf ~/snap
+    sudo rm -rf /snap
+    sudo rm -rf /var/snap
+    sudo rm -rf /var/lib/snapd
+    ```
