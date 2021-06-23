@@ -15,7 +15,7 @@
     ```
 * Unmount the snap mount points.
   
-Run `df`. If you find an entry that looks like `/snap/core/xxxx`, unmount it. xxxx will be diffeerent in your setup.
+  Run `df`. If you find an entry that looks like `/snap/core/xxxx`, unmount it. xxxx will be diffeerent in your setup.
     ```
     sudo umount /snap/core/xxxx
     ```
