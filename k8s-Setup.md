@@ -45,3 +45,8 @@
     sudo apt-get install -y kubelet kubeadm kubectl
     sudo apt-mark hold kubelet kubeadm kubectl
     ```
+  * Setting up control plane node (master node/k8hnode)
+	```
+	sudo sysctl net.bridge.bridge-nf-call-iptables=1
+	sudo kubeadm init --pod-network-cidr=192.168.1.16/24
+	```
