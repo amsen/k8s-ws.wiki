@@ -1,0 +1,1 @@
+Each of the nodes needs to be locked up to use a static IP address. 
