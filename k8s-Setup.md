@@ -34,7 +34,7 @@
     EOF
     sudo sysctl --system
     ```
-  * (Install kubeadm, kubelet and kubectl)[https://kubernetes.io/docs/setup/production-environment/tools/kubeadm/install-kubeadm/#installing-kubeadm-kubelet-and-kubectl]
+  * [Install kubeadm, kubelet and kubectl](https://kubernetes.io/docs/setup/production-environment/tools/kubeadm/install-kubeadm/#installing-kubeadm-kubelet-and-kubectl)
 
     ```
     sudo apt-get update
